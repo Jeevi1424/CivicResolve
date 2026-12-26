@@ -1,0 +1,118 @@
+# ─────────────────────────────────────────────
+#  React / Node.js
+# ─────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.pnp.*
+frontend/build/
+frontend/dist/
+frontend/.next/
+frontend/out/
+
+# ─────────────────────────────────────────────
+#  Java / Spring Boot
+# ─────────────────────────────────────────────
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+
+# ─────────────────────────────────────────────
+#  Maven
+# ─────────────────────────────────────────────
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ─────────────────────────────────────────────
+#  Gradle
+# ─────────────────────────────────────────────
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+.gradletasknamecache
+
+# ─────────────────────────────────────────────
+#  Environment files & secrets
+# ─────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.env
+secrets/
+credentials/
+**/application-secret*.yml
+**/application-secret*.yaml
+**/application-secret*.properties
+
+# ─────────────────────────────────────────────
+#  VS Code & Kiro
+# ─────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.history/
+*.code-workspace
+.kiro/cache/
+.kiro/tmp/
+
+# ─────────────────────────────────────────────
+#  Operating system temporary files
+# ─────────────────────────────────────────────
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ─────────────────────────────────────────────
+#  Build outputs & logs
+# ─────────────────────────────────────────────
+logs/
+*.log
+log/
+dist/
+out/
+*.pid
+*.seed
+*.pid.lock
+coverage/
+.nyc_output/
+*.lcov
+report/
+test-results/
